@@ -1,11 +1,18 @@
 {
     "name": "Compound - Atomic Habits Tracker",
     "short_name": "Compound",
-    "description": "Build atomic habits with the power of compounding. Based on Atomic Habits by James Clear.",
+    "description": "Build atomic habits with the power of compounding. Inspired by Atomic Habits by James Clear.",
     "start_url": "/",
+    "scope": "/",
     "display": "standalone",
     "background_color": "#0f0f17",
-    "theme_color": "#6366f1",
+    "theme_color": "#F26849",
+    "orientation": "portrait",
+    "categories": [
+        "productivity",
+        "health",
+        "lifestyle"
+    ],
     "icons": [
         {
             "src": "/icons/icon-192.png",
@@ -18,6 +25,33 @@
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [],
+    "shortcuts": [
+        {
+            "name": "Dashboard",
+            "short_name": "Dashboard",
+            "description": "View your habits",
+            "url": "/",
+            "icons": [
+                {
+                    "src": "/icons/icon-192.png",
+                    "sizes": "192x192"
+                }
+            ]
+        },
+        {
+            "name": "Stats",
+            "short_name": "Stats",
+            "description": "View your progress",
+            "url": "/stats",
+            "icons": [
+                {
+                    "src": "/icons/icon-192.png",
+                    "sizes": "192x192"
+                }
+            ]
         }
     ]
 }
