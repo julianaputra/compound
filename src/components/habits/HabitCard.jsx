@@ -60,10 +60,10 @@ export default function HabitCard({ habit, logs, onLog, onDelete }) {
             >
                 <Card
                     className={cn(
-                        "relative overflow-hidden transition-all duration-300",
+                        "relative overflow-hidden transition-all duration-300 habit-highlight",
                         showNeverMissTwice && "warning-glow border-orange-500",
-                        todayStatus === 'completed' && "border-green-500/50",
-                        todayStatus === 'easy_mode' && "border-indigo-500/50"
+                        todayStatus === 'completed' && "border-emerald-500/50",
+                        todayStatus === 'easy_mode' && "border-primary/50"
                     )}
                 >
                     {/* Warning Banner */}
@@ -73,7 +73,7 @@ export default function HabitCard({ habit, logs, onLog, onDelete }) {
                             animate={{ height: 'auto' }}
                             className="bg-orange-500/20 border-b border-orange-500/30 px-4 py-2"
                         >
-                            <div className="flex items-center gap-2 text-orange-400 text-sm">
+                            <div className="flex items-center gap-2 text-orange-600 text-sm">
                                 <AlertTriangle className="h-4 w-4" />
                                 <span className="font-medium">Don't break the chain! You missed yesterday.</span>
                             </div>
@@ -94,7 +94,7 @@ export default function HabitCard({ habit, logs, onLog, onDelete }) {
                                 {/* Habit Sentence */}
                                 <p className="text-foreground leading-relaxed">
                                     <span className="text-muted-foreground">After I </span>
-                                    <span className="font-medium text-indigo-400">{habit.anchor}</span>
+                                    <span className="font-medium text-primary">{habit.anchor}</span>
                                     <span className="text-muted-foreground">, I will </span>
                                     <motion.span
                                         key={isTwoMinuteMode ? 'easy' : 'full'}
@@ -102,7 +102,7 @@ export default function HabitCard({ habit, logs, onLog, onDelete }) {
                                         animate={{ opacity: 1 }}
                                         className={cn(
                                             "font-medium",
-                                            isTwoMinuteMode ? "text-yellow-400" : "text-green-400"
+                                            isTwoMinuteMode ? "text-amber-600" : "text-emerald-600"
                                         )}
                                     >
                                         {fullBehavior}
@@ -127,7 +127,7 @@ export default function HabitCard({ habit, logs, onLog, onDelete }) {
                             <div className="flex items-center gap-2">
                                 <Zap className={cn(
                                     "h-4 w-4 transition-colors",
-                                    isTwoMinuteMode ? "text-yellow-400" : "text-muted-foreground"
+                                    isTwoMinuteMode ? "text-amber-500" : "text-muted-foreground"
                                 )} />
                                 <Label htmlFor={`2min-${habit.id}`} className="text-sm cursor-pointer">
                                     2-Minute Mode

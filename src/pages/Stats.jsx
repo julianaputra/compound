@@ -78,14 +78,14 @@ export default function Stats() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
             >
-                <Card className="bg-gradient-to-br from-indigo-500/20 to-purple-500/20 border-indigo-500/30">
+                <Card className="bg-gradient-to-br from-primary/15 to-orange-400/15 border-primary/30">
                     <CardContent className="pt-6">
                         <div className="flex items-center justify-between">
                             <div>
                                 <p className="text-sm text-muted-foreground">Current Level</p>
-                                <p className="text-4xl font-bold text-indigo-400">{level}</p>
+                                <p className="text-4xl font-bold text-primary">{level}</p>
                             </div>
-                            <div className="w-20 h-20 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center">
+                            <div className="w-20 h-20 rounded-full gradient-primary flex items-center justify-center shadow-lg shadow-primary/30">
                                 <Award className="h-10 w-10 text-white" />
                             </div>
                         </div>
@@ -96,7 +96,7 @@ export default function Stats() {
                             </div>
                             <div className="h-2 bg-muted rounded-full overflow-hidden">
                                 <motion.div
-                                    className="h-full bg-gradient-to-r from-indigo-500 to-purple-500"
+                                    className="h-full bg-gradient-to-r from-primary to-orange-400"
                                     initial={{ width: 0 }}
                                     animate={{ width: `${((profile?.xp || 0) % XP_PER_LEVEL) / XP_PER_LEVEL * 100}%` }}
                                     transition={{ duration: 1, ease: 'easeOut' }}
@@ -157,8 +157,8 @@ export default function Stats() {
                     <Card>
                         <CardContent className="pt-6">
                             <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 rounded-lg bg-indigo-500/20 flex items-center justify-center">
-                                    <TrendingUp className="h-5 w-5 text-indigo-500" />
+                                <div className="w-10 h-10 rounded-lg bg-primary/15 flex items-center justify-center">
+                                    <TrendingUp className="h-5 w-5 text-primary" />
                                 </div>
                                 <div>
                                     <p className="text-2xl font-bold">{stats.completionRate}%</p>
@@ -177,8 +177,8 @@ export default function Stats() {
                     <Card>
                         <CardContent className="pt-6">
                             <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 rounded-lg bg-yellow-500/20 flex items-center justify-center">
-                                    <Calendar className="h-5 w-5 text-yellow-500" />
+                                <div className="w-10 h-10 rounded-lg bg-amber-500/15 flex items-center justify-center">
+                                    <Calendar className="h-5 w-5 text-amber-600" />
                                 </div>
                                 <div>
                                     <p className="text-2xl font-bold">{stats.totalEasyMode}</p>

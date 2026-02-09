@@ -36,7 +36,7 @@ export default function Login() {
     return (
         <div className="min-h-screen bg-background flex flex-col items-center justify-center p-4">
             {/* Background Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 via-background to-purple-500/10 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-br from-orange-100/50 via-background to-amber-50/30 pointer-events-none" />
 
             <motion.div
                 initial={{ opacity: 0, y: 20 }}

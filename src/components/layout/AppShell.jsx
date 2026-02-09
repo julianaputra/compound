@@ -38,7 +38,7 @@ export default function AppShell() {
                                 </div>
                                 <div className="h-2 bg-muted rounded-full overflow-hidden">
                                     <motion.div
-                                        className="h-full bg-gradient-to-r from-indigo-500 to-purple-500"
+                                        className="h-full bg-gradient-to-r from-primary to-orange-400"
                                         initial={{ width: 0 }}
                                         animate={{ width: `${progressPercent}%` }}
                                         transition={{ duration: 0.5, ease: 'easeOut' }}

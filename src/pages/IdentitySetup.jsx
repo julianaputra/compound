@@ -39,7 +39,7 @@ export default function IdentitySetup() {
     return (
         <div className="min-h-screen bg-background flex flex-col items-center justify-center p-4">
             {/* Background */}
-            <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 via-background to-purple-500/10 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-br from-orange-100/50 via-background to-amber-50/30 pointer-events-none" />
 
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -53,7 +53,7 @@ export default function IdentitySetup() {
                     transition={{ type: 'spring', bounce: 0.5 }}
                     className="flex justify-center mb-6"
                 >
-                    <div className="w-20 h-20 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center">
+                    <div className="w-20 h-20 rounded-full gradient-primary flex items-center justify-center shadow-lg shadow-primary/30">
                         <Target className="h-10 w-10 text-white" />
                     </div>
                 </motion.div>
